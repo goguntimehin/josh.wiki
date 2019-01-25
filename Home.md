@@ -1,1 +1,1 @@
-Welcome to the josh wiki!
+![](https://github.com/goguntimehin/josh/blob/master/josh1.PNG)Welcome to the josh wiki!
