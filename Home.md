@@ -1,1 +1,2 @@
-![](https://github.com/goguntimehin/josh/blob/master/brackets.docx)![](https://github.com/goguntimehin/josh/blob/master/GitHubDesktop.exe)![](https://github.com/goguntimehin/josh/blob/master/josh1.PNG)Welcome to the josh wiki!
+GitHub Desktop:
+![](https://github.com/goguntimehin/josh/blob/master/Github%20Screenshot.png)
