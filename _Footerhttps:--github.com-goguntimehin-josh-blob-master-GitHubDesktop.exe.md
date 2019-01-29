@@ -1,1 +1,1 @@
-GitHub desktop screenshot
+GitHub desktop screenshot![](https://github.com/goguntimehin/josh/wiki/_Footerhttps:--github.com-goguntimehin-josh-blob-master-GitHubDesktop.exe/_edit)
